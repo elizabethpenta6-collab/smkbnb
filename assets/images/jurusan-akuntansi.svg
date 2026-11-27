@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="bgAkl" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#064E3B"/>
+      <stop offset="100%" stop-color="#047857"/>
+    </linearGradient>
+    <linearGradient id="cardAkl" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#ECFDF5"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bgAkl)"/>
+  <circle cx="680" cy="90" r="170" fill="#10B981" fill-opacity="0.18"/>
+  <circle cx="110" cy="420" r="140" fill="#FBBF24" fill-opacity="0.12"/>
+  <!-- Dashboard Window -->
+  <rect x="110" y="75" width="470" height="330" rx="18" fill="url(#cardAkl)" stroke="#A7F3D0" stroke-width="2"/>
+  <rect x="110" y="75" width="470" height="44" rx="18" fill="#065F46"/>
+  <rect x="110" y="102" width="470" height="17" fill="#065F46"/>
+  <circle cx="138" cy="97" r="6" fill="#F87171"/>
+  <circle cx="158" cy="97" r="6" fill="#FBBF24"/>
+  <circle cx="178" cy="97" r="6" fill="#34D399"/>
+  <text x="205" y="102" fill="#ECFDF5" font-family="sans-serif" font-size="14" font-weight="700">Sistem Akuntansi Digital — AKL</text>
+  <!-- Bar Chart -->
+  <rect x="145" y="145" width="230" height="145" rx="10" fill="#F0FDF4" stroke="#BBF7D0"/>
+  <rect x="172" y="220" width="24" height="50" rx="4" fill="#34D399"/>
+  <rect x="210" y="195" width="24" height="75" rx="4" fill="#10B981"/>
+  <rect x="248" y="175" width="24" height="95" rx="4" fill="#059669"/>
+  <rect x="286" y="160" width="24" height="110" rx="4" fill="#047857"/>
+  <rect x="324" y="185" width="24" height="85" rx="4" fill="#F59E0B"/>
+  <!-- Ledger Lines -->
+  <rect x="395" y="145" width="155" height="65" rx="10" fill="#FFFFFF" stroke="#D1FAE5"/>
+  <text x="412" y="172" fill="#065F46" font-family="sans-serif" font-size="12" font-weight="700">NERACA SALDO</text>
+  <text x="412" y="196" fill="#047857" font-family="sans-serif" font-size="18" font-weight="800">Rp 148.500.000</text>
+  <rect x="395" y="224" width="155" height="66" rx="10" fill="#FFFFFF" stroke="#D1FAE5"/>
+  <text x="412" y="250" fill="#065F46" font-family="sans-serif" font-size="12" font-weight="700">STATUS PAJAK</text>
+  <rect x="412" y="262" width="108" height="18" rx="9" fill="#D1FAE5"/>
+  <text x="424" y="275" fill="#065F46" font-family="sans-serif" font-size="11" font-weight="700">e-Faktur Valid ✓</text>
+  <!-- Bottom Table -->
+  <rect x="145" y="308" width="405" height="72" rx="10" fill="#FFFFFF" stroke="#D1FAE5"/>
+  <rect x="165" y="326" width="140" height="10" rx="5" fill="#A7F3D0"/>
+  <rect x="165" y="348" width="240" height="10" rx="5" fill="#D1FAE5"/>
+  <rect x="440" y="330" width="90" height="24" rx="6" fill="#059669"/>
+  <!-- Calculator Floating Card -->
+  <rect x="520" y="190" width="175" height="235" rx="18" fill="#0F2547" stroke="#FBBF24" stroke-width="2.5"/>
+  <rect x="540" y="212" width="135" height="44" rx="8" fill="#1E3A8A"/>
+  <text x="662" y="241" text-anchor="end" fill="#FDE68A" font-family="monospace" font-size="20" font-weight="700">98.5%</text>
+  <rect x="540" y="274" width="38" height="30" rx="6" fill="#1E40AF"/>
+  <rect x="588" y="274" width="38" height="30" rx="6" fill="#1E40AF"/>
+  <rect x="636" y="274" width="38" height="30" rx="6" fill="#F59E0B"/>
+  <rect x="540" y="314" width="38" height="30" rx="6" fill="#1E40AF"/>
+  <rect x="588" y="314" width="38" height="30" rx="6" fill="#1E40AF"/>
+  <rect x="636" y="314" width="38" height="30" rx="6" fill="#1E40AF"/>
+  <rect x="540" y="354" width="86" height="30" rx="6" fill="#10B981"/>
+  <rect x="636" y="354" width="38" height="30" rx="6" fill="#F59E0B"/>
+</svg>

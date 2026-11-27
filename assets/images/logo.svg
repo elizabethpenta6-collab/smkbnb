@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <defs>
+    <linearGradient id="shieldGrad" x1="15" y1="10" x2="105" y2="110" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F2547"/>
+      <stop offset="100%" stop-color="#1E40AF"/>
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="25" y1="20" x2="95" y2="100" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FBBF24"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+  </defs>
+  <path d="M60 8L104 24V58C104 86.5 85.2 106.4 60 114C34.8 106.4 16 86.5 16 58V24L60 8Z" fill="url(#shieldGrad)" stroke="url(#goldGrad)" stroke-width="4"/>
+  <path d="M60 22L88 33V56C88 76.5 76.1 91.5 60 97.5C43.9 91.5 32 76.5 32 56V33L60 22Z" fill="#0B1B36" fill-opacity="0.55" stroke="#F59E0B" stroke-opacity="0.45" stroke-width="1.5"/>
+  <!-- Book & Torch Emblem -->
+  <path d="M40 67C46 64 53 64 60 68C67 64 74 64 80 67V81C73 78 66 78 60 82C54 78 47 78 40 81V67Z" fill="#FFFFFF"/>
+  <path d="M60 68V82" stroke="#0F2547" stroke-width="2"/>
+  <!-- Gear / Tech Star -->
+  <circle cx="60" cy="48" r="11" stroke="url(#goldGrad)" stroke-width="3" fill="none"/>
+  <path d="M60 32V37M60 59V64M44 48H49M71 48H76M48.7 36.7L52.2 40.2M67.8 55.8L71.3 59.3M71.3 36.7L67.8 40.2M52.2 55.8L48.7 59.3" stroke="url(#goldGrad)" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="60" cy="48" r="4" fill="#FBBF24"/>
+</svg>
